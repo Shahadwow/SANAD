@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+
+# AI models
+*.pkl
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+.env
+
+# Build
+dist/
+build/
+temp/
